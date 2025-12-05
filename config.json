@@ -1,0 +1,21 @@
+{
+    "servers": [
+        {
+            "name": "本地服务器",
+            "url": "ws://localhost:8080/ws"
+        },
+        {
+            "name": "127.0.0.1:8080",
+            "url": "ws://127.0.0.1:8080/ws"
+        },
+        {
+            "name": "公网(free.idcfengye.com:10226)",
+            "url": "ws://free.idcfengye.com:10226/ws"
+        }
+    ],
+    "ai_api": {
+        "api_key": "sk-kboatbesgcfktkoapynmkaejkvalhllmrmtccwnlcqpnhkic",
+        "model_name": "Qwen/Qwen2.5-7B-Instruct",
+        "api_url": "https://api.siliconflow.cn/v1/"
+    }
+}
